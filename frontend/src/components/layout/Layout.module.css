@@ -1,0 +1,18 @@
+.layout {
+	display: flex;
+	min-height: 100vh;
+}
+
+.main {
+	flex: 1;
+	padding: var(--spacing-xl);
+	overflow-y: auto;
+	height: 100vh;
+	background-color: var(--color-bg-secondary);
+}
+
+.content {
+	width: 100%;
+	max-width: 1400px;
+	margin: 0 auto;
+}

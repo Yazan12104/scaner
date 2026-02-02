@@ -1,0 +1,116 @@
+.container {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-xl);
+}
+
+.header {
+	margin-bottom: var(--spacing-md);
+}
+
+.title {
+	font-size: var(--font-size-2xl);
+	font-weight: var(--font-weight-bold);
+	color: var(--color-text-primary);
+	margin-bottom: var(--spacing-xs);
+}
+
+.subtitle {
+	color: var(--color-text-secondary);
+	font-size: var(--font-size-base);
+}
+
+.statsGrid {
+	display: grid;
+	grid-template-columns: repeat(1, 1fr);
+	gap: var(--spacing-lg);
+}
+
+@media (min-width: 768px) {
+	.statsGrid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (min-width: 1024px) {
+	.statsGrid {
+		grid-template-columns: repeat(4, 1fr);
+	}
+}
+
+.statCard {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-md);
+	padding: var(--spacing-lg);
+}
+
+.statIcon {
+	padding: var(--spacing-md);
+	border-radius: 50%;
+	opacity: 0.1;
+}
+
+.statIconInner {
+	opacity: 1;
+}
+
+.statContent {
+	flex: 1;
+}
+
+.statLabel {
+	color: var(--color-text-secondary);
+	font-size: var(--font-size-sm);
+	font-weight: var(--font-weight-medium);
+	margin-bottom: var(--spacing-xs);
+}
+
+.statValue {
+	font-size: var(--font-size-2xl);
+	font-weight: var(--font-weight-bold);
+	color: var(--color-text-primary);
+}
+
+.infoGrid {
+	display: grid;
+	grid-template-columns: repeat(1, 1fr);
+	gap: var(--spacing-lg);
+}
+
+@media (min-width: 1024px) {
+	.infoGrid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+.welcomeCard {
+	background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
+	color: white;
+	border: none;
+	padding: var(--spacing-xl);
+}
+
+.welcomeTitle {
+	font-size: var(--font-size-xl);
+	font-weight: var(--font-weight-bold);
+	margin-bottom: var(--spacing-sm);
+}
+
+.welcomeText {
+	color: rgba(255, 255, 255, 0.9);
+	margin-bottom: var(--spacing-lg);
+	line-height: var(--line-height-relaxed);
+}
+
+.alertsTitle {
+	font-weight: var(--font-weight-bold);
+	color: var(--color-text-primary);
+	margin-bottom: var(--spacing-md);
+}
+
+.emptyState {
+	text-align: center;
+	color: var(--color-text-tertiary);
+	padding: var(--spacing-xl) 0;
+}
